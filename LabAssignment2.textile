@@ -10,4 +10,5 @@ This project takes a text file as input and gives most used combinations of two 
 "Output for the sample input":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/tree/master/LabAssignment2/Source/WordCombination/output
 **Code**
 "Word Combinations":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment2/Source/WordCombination/src/main/scala/WordCombinations.scala
-
+**Map Reduce paradigm**
+"Map reduce flow of program":https://www.dropbox.com/s/fs5a0hiyafr1yxk/Word%20Combinations.JPG?dl=0 !https://www.dropbox.com/s/fs5a0hiyafr1yxk/Word%20Combinations.JPG?dl=0!

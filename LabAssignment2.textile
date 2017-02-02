@@ -1,0 +1,13 @@
+**1.Spark Programming:**
+Write a spark program with an interesting use case using text data as the input and program should have at least Two Spark Transformations and Two Spark Actions.
+
+**Use case**
+This project takes a text file as input and gives most used combinations of two words.
+
+**Input:** 
+"Sample Input":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment2/Source/WordCombination/About_UMKC
+**Output**
+"Output for the sample input":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/tree/master/LabAssignment2/Source/WordCombination/output
+**Code**
+"Word Combinations":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment2/Source/WordCombination/src/main/scala/WordCombinations.scala
+

@@ -1,4 +1,5 @@
-**Video Summary :**
+h1. Video Summary
+
 Build a simple application to give the summary of a video by using Clarifai API. Using OpenImg Library to the key-frame images from the clarifai API. 
 
 **Input mkv video**
@@ -12,10 +13,35 @@ Build a simple application to give the summary of a video by using Clarifai API.
 Comparing keypoints between every two adjacent frames we can get the "Mainframes":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/tree/master/LabAssignment3/Video%20Summarization/Source/videosummary/output/mainframes.
 
 **Annotation**
-Main frames are "annotated":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment3/Video%20Summarization/Documentation/screenshot.png using "clarify API":https://www.clarifai.com/.
+Main frames are annotated using "clarify API":https://www.clarifai.com/ !https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment3/Video%20Summarization/Documentation/screenshot.png!
 
 **Code**
 "Videosummary Class":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment3/Video%20Summarization/Source/videosummary/src/main/java/videosummary.java
 
 **Summary**
-"video Summary":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment3/Video%20Summarization/Source/videosummary/output/summary.txt txt document
+"video Summary":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment3/Video%20Summarization/Source/videosummary/output/summary.txt summarized txt document of the video.
+
+h1. Linear Reggression
+
+Implement to build a linear regression model for selected two parameters for chimpanzee’s daily movement, activities and interaction. Define your own datasets.
+
+**Data Set**
+
+Let us consider "This Data set":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment3/linear%20regression/Source/Linear/input/Chimp.data
+
+Daily movement will be response determined on two of the variables  activities and interactions of chimpanzee
+we will divide the data set in to training and testing part to learn model and test the model for finding efficiency of prediction.
+
+"Regression code":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment3/linear%20regression/Source/Linear/src/main/scala/LinearRegressionwithSGD.scala using spark Mlib.
+
+"Model":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/tree/master/LabAssignment3/linear%20regression/Source/Linear/output/LinearRegressionWithSGDModel that was generated and trained using our own data set.
+
+After prediction training and test error are very due to data set being random 
+ !https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment3/linear%20regression/Documentation/output.png!
+
+h1. K-Means
+
+Implement K-Means clustering for the clusters of the chimpanzee’s activities. Define your own data sets.
+
+
+

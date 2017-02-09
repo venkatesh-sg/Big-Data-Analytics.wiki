@@ -12,7 +12,7 @@ Build a simple application to give the summary of a video by using Clarifai API.
 Comparing keypoints between every two adjacent frames we can get the "Mainframes":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/tree/master/LabAssignment3/Video%20Summarization/Source/videosummary/output/mainframes.
 
 **Annotation**
-Main frames are annotated using "clarify API":https://www.clarifai.com/.
+Main frames are "annotated":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment3/Video%20Summarization/Documentation/screenshot.png using "clarify API":https://www.clarifai.com/.
 
 **Code**
 "Videosummary Class":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment3/Video%20Summarization/Source/videosummary/src/main/java/videosummary.java

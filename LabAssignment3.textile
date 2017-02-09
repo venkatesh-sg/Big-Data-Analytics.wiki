@@ -43,5 +43,28 @@ h1. K-Means
 
 Implement K-Means clustering for the clusters of the chimpanzee’s activities. Define your own data sets.
 
+**Data Set**
+
+"Data set":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment3/kmeans/Source/kMeans/input/chimploc.txt we using here will be chimpanzee position for every 4Hr in a day(24Hr).
+
+Considering 3 groups in a 6 chimpanzee's generated 3 clusters using "K-means Algorithm":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment3/kmeans/Source/kMeans/src/main/scala/kMeansClustering.scala
+
+**Code**
+"Code":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment3/kmeans/Source/kMeans/src/main/scala/kMeansClustering.scala for dividing the data in to clusters
+
+**Output**
+ Output will be cluster number that chimpanzee belongs to. !https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment3/kmeans/Documentation/output.png!
+
+Chimp1 belongs to one group.
+chimp2,chimp3 belongs to one group
+chimp4,chimp5,chimp6 belongs to one group.
+
+**Model** 
+"Model":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/tree/master/LabAssignment3/kmeans/Source/kMeans/output/KMeansModel generated on position of chimps.
+
+
+
+
+
 
 

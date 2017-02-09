@@ -1,0 +1,21 @@
+**Video Summary :**
+Build a simple application to give the summary of a video by using Clarifai API. Using OpenImg Library to the key-frame images from the clarifai API. 
+
+**Input mkv video**
+"Edited video":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment3/Video%20Summarization/Source/videosummary/input/crosswalk.mkv
+"Uncut Video":https://www.youtube.com/watch?v=A3Qt0Qp7c_I
+
+**Frames**
+"Frames":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/tree/master/LabAssignment3/Video%20Summarization/Source/videosummary/output/frames are extracted from the video using open image library and 293 frames are extracted from this "video":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment3/Video%20Summarization/Source/videosummary/input/crosswalk.mkv.
+
+**Mainframes**
+Comparing keypoints between every two adjacent frames we can get the "Mainframes":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/tree/master/LabAssignment3/Video%20Summarization/Source/videosummary/output/mainframes.
+
+**Annotation**
+Main frames are annotated using "clarify API":https://www.clarifai.com/.
+
+**Code**
+"Videosummary Class":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment3/Video%20Summarization/Source/videosummary/src/main/java/videosummary.java
+
+**Summary**
+"video Summary":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment3/Video%20Summarization/Source/videosummary/output/summary.txt txt document

@@ -1,0 +1,37 @@
+h1. Image Classification
+
+Create your own dataset for Image Classification Problem. Use the workflow as discussed in the Tutorial 4 Session using Decision Tree Algorithm. Report the accuracy and confusion matrix obtained.
+
+**Data Set**
+Both "training":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/tree/master/LabAssignment4/Source/Image_Classification1/Input/Train and "testing":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/tree/master/LabAssignment4/Source/Image_Classification1/Input/Test data is of four categories.
+1)"Road crossing":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/tree/master/LabAssignment4/Source/Image_Classification1/Input/Train/crossing
+2)"Human faces":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/tree/master/LabAssignment4/Source/Image_Classification1/Input/Train/faces
+3)"Trafic Lights":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/tree/master/LabAssignment4/Source/Image_Classification1/Input/Train/lights
+4)"Walk Paths":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/tree/master/LabAssignment4/Source/Image_Classification1/Input/Train/paths
+
+**Classification Flow**
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment4/Documentation/Classification%20Flow.png!
+
+**Feature Extraction**
+Feature extraction from the images is done using "OpenCV":http://opencv.org/ library 
+Extracted "Features":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/tree/master/LabAssignment4/Source/Image_Classification1/Output/features are used in generating clusters.
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment4/Documentation/Features.JPG!
+
+**KMeans Clustering and Histograms generation**
+"KMeans Clusters":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/tree/master/LabAssignment4/Source/Image_Classification1/Output/KMeansmodel are generated using features and "Histogram":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/tree/master/LabAssignment4/Source/Image_Classification1/Output/histograms is generated for every image.
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment4/Documentation/Histograms%20and%20BOW.JPG!
+
+**Decision Tree**
+"Decision tree":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/tree/master/LabAssignment4/Source/Image_Classification1/Output/Decisiontree is generated using best parameters which are obtained from splitting of training data into again training and testing and generate model for every possible combination of parameters 
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment4/Documentation/Decisiontree_training_for_best_param.JPG!
+
+**Classification**
+"Classification":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment4/Source/Image_Classification1/src/main/scala/Classification_TestInput.scala is done for every test image using Decision Tree Model generated and accuracy, confusion matrix are generated.
+**Accuracy = 35%**
+**confusion matrix**
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment4/Documentation/Confusion_Matrix.JPG!
+
+**"Classification Main Class":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment4/Source/Image_Classification1/src/main/scala/Classification_Main.scala** 
+**"KMeans Class":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment4/Source/Image_Classification1/src/main/scala/kMeans.scala**
+**"Histogram generation":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment4/Source/Image_Classification1/src/main/scala/Image_Histogram.scala**
+**"Decision Tree Model generation":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment4/Source/Image_Classification1/src/main/scala/Decisiontree.scala**

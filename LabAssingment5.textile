@@ -8,7 +8,7 @@ Both "training":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignmen
 3)"Trafic Lights":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/tree/master/LabAssignment4/Source/Image_Classification1/Input/Train/lights
 4)"Walk Paths":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/tree/master/LabAssignment4/Source/Image_Classification1/Input/Train/paths
 
-These four categories will play important role in our project which is a navigation system for visually impaired. At intersections, system has to classify between crossings, signals and 
+These four categories will play important role in our project which is a navigation system for visually impaired. At intersections, system has to classify between crossings, signals and paths.
 
 **Classification Flow**
 !https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment4/Documentation/Classification%20Flow.png!
@@ -46,5 +46,36 @@ Confusion matrix and efficiency
 
 
 h1. SparkAPI
+
+**Data Set**
+
+Both "training":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/tree/master/LabAssignment4/Source/Image_Classification1/Input/Train and "testing":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/tree/master/LabAssignment4/Source/Image_Classification1/Input/Test data is of four categories.
+1)"Road crossing":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/tree/master/LabAssignment4/Source/Image_Classification1/Input/Train/crossing
+2)"Human faces":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/tree/master/LabAssignment4/Source/Image_Classification1/Input/Train/faces
+3)"Trafic Lights":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/tree/master/LabAssignment4/Source/Image_Classification1/Input/Train/lights
+4)"Walk Paths":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/tree/master/LabAssignment4/Source/Image_Classification1/Input/Train/paths
+
+Testing is done from a remote web application using API call.
+
+"Server Binding":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment5/Source/SparkAPI/Image_Classification_SparkAPI/src/main/scala/Server.scala for source code
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment5/Documentation/SparkAPI/Spark_Server.JPG!
+
+"Web Application for Testing":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment5/Source/SparkAPI/WebApp/index.html
+
+Prediction request from Web Application!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment5/Documentation/SparkAPI/prediction1%20request.JPG!
+
+Image Decoding at Spark!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment5/Documentation/SparkAPI/Image%20Decode.JPG!
+
+Image Histogram!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment5/Documentation/SparkAPI/Image%20Histogram.JPG!
+
+**Prediction1**
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment5/Documentation/SparkAPI/prediction1.JPG!
+**Prediction2**
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment5/Documentation/SparkAPI/prediction2.JPG!
+**Prediction3**
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment5/Documentation/SparkAPI/prediction3.JPG!
+**Prediction4**
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment5/Documentation/SparkAPI/prediction4.JPG!
+
 
 

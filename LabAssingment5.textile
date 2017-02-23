@@ -1,0 +1,50 @@
+h1. Image Classification
+
+**Data Set**
+
+Both "training":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/tree/master/LabAssignment4/Source/Image_Classification1/Input/Train and "testing":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/tree/master/LabAssignment4/Source/Image_Classification1/Input/Test data is of four categories.
+1)"Road crossing":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/tree/master/LabAssignment4/Source/Image_Classification1/Input/Train/crossing
+2)"Human faces":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/tree/master/LabAssignment4/Source/Image_Classification1/Input/Train/faces
+3)"Trafic Lights":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/tree/master/LabAssignment4/Source/Image_Classification1/Input/Train/lights
+4)"Walk Paths":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/tree/master/LabAssignment4/Source/Image_Classification1/Input/Train/paths
+
+These four categories will play important role in our project which is a navigation system for visually impaired. At intersections, system has to classify between crossings, signals and 
+
+**Classification Flow**
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment4/Documentation/Classification%20Flow.png!
+
+**Feature Extraction**
+Feature extraction from the images is done using "OpenCV":http://opencv.org/ library 
+Extracted "Features":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/tree/master/LabAssignment4/Source/Image_Classification1/Output/features are used in generating clusters.
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment4/Documentation/Features.JPG!
+
+**KMeans Clustering and Histograms generation**
+"KMeans Clusters":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/tree/master/LabAssignment4/Source/Image_Classification1/Output/KMeansmodel are generated using features and "Histogram":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/tree/master/LabAssignment4/Source/Image_Classification1/Output/histograms is generated for every image.
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment4/Documentation/Histograms%20and%20BOW.JPG!
+
+**Using Random Forest**
+
+RandomForest model is generated using Best parameters.
+Best parameters are selected by splitting training data into 70:30 and again train and test for each parameter combination and try to get least test error
+
+"RandomForest Model is generated":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/tree/master/LabAssignment5/Source/ImageClassification_RandomForest/Output/Randomforest
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment5/Documentation/ImageClassification/Nb%20Rf%20Dt%20Models.JPG!
+
+Confusion Matrix and Efficiency of the classification.
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment5/Documentation/ImageClassification/Rf%20cunfusion%20matrix.JPG!
+
+
+**Using NaiveBayes**
+
+Model is generated and trained using NaiveBayes classification
+"NaiveBayes Model":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/tree/master/LabAssignment5/Source/ImageClassification_NaiveBayes/Output/Naivebayes
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment5/Documentation/ImageClassification/Nb%20Rf%20Dt%20Models.JPG!
+
+Confusion matrix and efficiency
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment5/Documentation/ImageClassification/Nb%20cunfusion%20matrix.JPG!
+
+
+
+h1. SparkAPI
+
+

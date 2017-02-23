@@ -11,7 +11,7 @@ Both "training":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignmen
 These four categories will play important role in our project which is a navigation system for visually impaired. At intersections, system has to classify between crossings, signals and paths.
 
 **Classification Flow**
-!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment4/Documentation/Classification%20Flow.png!
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment5/Documentation/ImageClassification/Classification%20Flow.png!
 
 **Feature Extraction**
 Feature extraction from the images is done using "OpenCV":http://opencv.org/ library 
@@ -70,12 +70,40 @@ Image Histogram!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignmen
 
 **Prediction1**
 !https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment5/Documentation/SparkAPI/prediction1.JPG!
+
 **Prediction2**
 !https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment5/Documentation/SparkAPI/prediction2.JPG!
+
 **Prediction3**
 !https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment5/Documentation/SparkAPI/prediction3.JPG!
+
 **Prediction4**
 !https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment5/Documentation/SparkAPI/prediction4.JPG!
+
+h1. Google Conversation Actions API
+
+Agent VideoSummary was created with some Intents and simulated using google web simulator
+
+"Agent":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment5/Source/GoogleConversationActionsAPI/VideoSummary.zip
+
+**Intents**!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment5/Documentation/GoogleConversationActionsAPI/Intents.JPG!
+
+**Entities**!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment5/Documentation/GoogleConversationActionsAPI/Entities.JPG!
+
+**Invocation Name**
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment5/Documentation/GoogleConversationActionsAPI/apipreview.JPG!
+
+**Initial Dailog**
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment5/Documentation/GoogleConversationActionsAPI/api%20dailog.JPG!
+
+**Respose json**
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment5/Documentation/GoogleConversationActionsAPI/api%20response.JPG!
+
+**Dailog Continuation**
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment5/Documentation/GoogleConversationActionsAPI/api%20dailog1.JPG!
+
+
+
 
 
 

@@ -1,0 +1,64 @@
+h1. Object Detection and Classification
+
+**Data Set**
+"Input Video":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment6/Source/ObjectDetection_ImageClassification/Data/InputVideo/crosswalk.mkv 
+**Registered Objects**
+"Object1":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment6/Source/ObjectDetection_ImageClassification/Data/RegisteredImages/0.JPG Walk Sign Button
+"Object2":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment6/Source/ObjectDetection_ImageClassification/Data/RegisteredImages/1.JPG Crossing
+"Object3":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment6/Source/ObjectDetection_ImageClassification/Data/RegisteredImages/2.JPG Traffic Signal
+
+**Object Detection**
+Object detection is done using "OpenImaj":http://openimaj.org/ library and features are generated using registered objects. These features are used as training features for a classification model.
+Training Features Generated-"Features":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment6/Source/ObjectDetection_ImageClassification/Data/TrainingFeatures/Features.txt
+"Test Images":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/tree/master/LabAssignment6/Source/ObjectDetection_ImageClassification/Data/TestImages
+Test feature Generated-"Features":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/tree/master/LabAssignment6/Source/ObjectDetection_ImageClassification/Data/TestingFeatures
+
+**Classification**
+Classification Algorithms
+"RandomForest":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment6/Source/ObjectDetection_ImageClassification/src/main/scala/Classification_RF.scala
+"DecisionTree":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment6/Source/ObjectDetection_ImageClassification/src/main/scala/Classification_DT.scala
+Both the Algorithms are trained on same features and tested on same test images
+Accuracy and Confusion Matrix Of RandomForest
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment6/Documentation/ObjectDetection%26ImageClassification/RandomForestMatrix.JPG!
+
+Accuracy and Confusion Matrix of DecisionTree
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment6/Documentation/ObjectDetection%26ImageClassification/DecisionTreeMatrix.JPG!
+
+h1. FuzzySparkAPI
+
+**ServerSide**
+Classification Algorithm used in SparkAPI is "RandomForest":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment6/Source/FuzzySparkAPI/src/main/scala/Classification_RF.scala Algorithm
+Features Extraction for Test Image are extracted using OpenImaj Library and fed to Random forest Classification model to classify
+
+On starting the server and waiting for request to be made
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment6/Documentation/FuzzySparkAPI/Serverstart.JPG!
+
+After making request
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment6/Documentation/FuzzySparkAPI/ImageReceived.JPG!
+
+**Client Side**
+
+"Android Application":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/tree/master/LabAssignment6/Source/Tutorial-6%20Android%20App
+Request is been send from the android application
+Selection from the Gallery.
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment6/Documentation/FuzzySparkAPI/Gallery.jpg!
+Select SparkApi Image Button
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment6/Documentation/FuzzySparkAPI/SparkAPI%20selection.jpg!
+Result Obtained from the SparkApi
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment6/Documentation/FuzzySparkAPI/Result.jpg!
+
+h1. ClarifaiAPI
+
+Selection from the Gallery
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment6/Documentation/ClarifaiAPI/GotoGallery.jpg!
+
+Image selected
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment6/Documentation/ClarifaiAPI/Clarifai%20selection.jpg!
+
+Result from the API
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment6/Documentation/ClarifaiAPI/Clarifai%20result.jpg!
+
+Result for Laptop
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment6/Documentation/ClarifaiAPI/Dell.jpg!
+
+"Android Application":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/tree/master/LabAssignment6/Source/Tutorial-6%20Android%20App

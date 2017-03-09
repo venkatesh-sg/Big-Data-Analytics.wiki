@@ -1,0 +1,43 @@
+h1. Linear Regression
+
+**Data Set**
+"Data-set is a wine quality estimation":https://archive.ics.uci.edu/ml/datasets/Wine+Quality
+There are 11 Variables to predict quality of wine produced.
+1 - fixed acidity 
+2 - volatile acidity 
+3 - citric acid 
+4 - residual sugar 
+5 - chlorides 
+6 - free sulfur dioxide 
+7 - total sulfur dioxide 
+8 - density 
+9 - pH 
+10 - sulphates 
+11 - alcohol level 
+"csv file of the data":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment7/Source/LinearRegression/winequality.csv
+
+**Linear Regression Using all Variables**
+Training of the data is done through "tf.contrib.learn":https://www.tensorflow.org/api_docs/python/tf/contrib/learn/LinearRegressor library
+
+Data of 4989 rows split in to 4000 for training and remaining for testing
+"Training and Testing Code":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment7/Source/LinearRegression/LinearRegressionAllVariables.py
+
+Training Cost and Testing Cost when all the variables are used in prediction are
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment7/Documentation/cost11.png!
+
+**Linear Regression using only Residual Sugar variable**
+Training and testing is done only using sugar variable 
+"Code for Linear regression":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment7/Source/LinearRegression/LinearRegressionOneVariable.py
+training and testing errors are
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment7/Documentation/cost.png!
+
+Plot for Regression line and Original data
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment7/Documentation/plot.png!
+
+h1. Cross Validation
+
+Data set is divided in to K equal parts and testing is done using only one part while training is done using remaining K-1 parts.This processes is done for each part and test error is averaged in order to get estimate of fit of the model.
+
+"code for cross validation":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment7/Source/LinearRegression/LRCrossValidation.py
+Real test error for this data set is 0.675 not 0.494 as it is before when testing is done only one time and using fixed data.
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment7/Documentation/CV.png!

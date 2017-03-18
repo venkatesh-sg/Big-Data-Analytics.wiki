@@ -1,0 +1,32 @@
+h1. TensorFlow
+
+**Write a TensorFlow program for the following Task.** 
+a.Implement SoftMax Classification for Image Dataset that is not covered in class. Report accuracy,  
+b.Visualizations(Tensor Board): training and testing both.
+
+**DataSet**
+Data is few classes from Caltech dataset
+"InputData":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/tree/master/LabAssignment8/Source/softmax/Data
+"TestData":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/tree/master/LabAssignment8/Source/softmax/TestData
+scaled down the pictures to 200*200 
+"Training program":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment8/Source/softmax/train.py
+"Test program":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment8/Source/softmax/test.py 
+"Trained Model":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/tree/master/LabAssignment8/Source/softmax/Output
+**Graph**
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment8/Documentation/softmax/graph-run%3D.png!
+**Histograms**
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment8/Documentation/softmax/weight.jpg!
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment8/Documentation/softmax/bias.jpg!
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment8/Documentation/softmax/hist.jpg!
+
+h1. Cardboard APP
+
+**Input Video**  video was deleted from Github commit due maximum size condition.
+"**APP**":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/tree/master/LabAssignment8/Source/CardboardApp/app
+**Video View**
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment8/Documentation/CardboardAPP/1.PNG!
+
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment8/Documentation/CardboardAPP/2.PNG!
+
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment8/Documentation/CardboardAPP/3.PNG!
+ 

@@ -1,0 +1,33 @@
+h1. TensorFlow 
+
+a.Implement a CNN model for image classification for the datasets that you consider relevant to your project. 
+
+b.Report accuracy and time to build the CNN model. 
+
+c.Visualizations (Tensor Board): training, loss, weights etc.
+
+**DataSet**
+Data is few classes from Caltech dataset consisting of 2500 images
+"InputData":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/tree/master/LabAssignment9/Source/CNNClassification/Data
+"TestData":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/tree/master/LabAssignment9/Source/CNNClassification/TestData
+scaled down the pictures to 100*100 
+"Training and Testing program":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment9/Source/CNNClassification/Model.py
+"Model and log file created in output folder":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/tree/master/LabAssignment9/Source/CNNClassification/Output
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment9/Documentation/model.png!
+model is compreesed due to its large size
+Training and Testing accuracy of model is
+Training accuracy 97%
+Testing accuracy 67%
+Time taken to build model is 17042612 seconds due to large size of images
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment9/Documentation/accuracy.png!
+**Summary**
+Graph
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment9/Documentation/graph-run%3D%20(1).png!
+
+Accuracy
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment9/Documentation/accurayhist.png!
+
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment9/Documentation/accuracydis.png!
+
+Entropy
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment9/Documentation/cross_entropy.jpg!

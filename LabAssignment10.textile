@@ -82,7 +82,7 @@ b.Connect the web application to TensorFlow API
 
 "**Test Images**":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/tree/master/LabAssignment10/Source/tensorflow-web/static/Images
 
-**Model and Labels**:https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/tree/master/LabAssignment10/Source/tensorflow-web/data
+"**Model and Labels**":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/tree/master/LabAssignment10/Source/tensorflow-web/data
 
 **Requesting from web app**
 !https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment10/Documentation/webapp/request.png!

@@ -1,0 +1,90 @@
+h1. TensorFlow 
+
+Write a TensorFlow program for the following Task. 
+
+a.Retrain Inception Model final layer for Image Dataset that is not covered in class. Report accuracy etc. 
+
+b.Visualizations (Tensor Board): training, loss, weights etc. and validation 
+
+c.Report Confusion Matrix for training and validation/testin
+
+**DataSet**
+Data is few classes from Caltech dataset consisting of 2500 images
+"InputData":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/tree/master/LabAssignment10/Source/Inception/data/Caltechdata
+"Bottlenecks generated":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/tree/master/LabAssignment10/Source/Inception/data/bottlenecks
+"Inception model generated":https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/tree/master/LabAssignment10/Source/Inception/data/inception
+
+**Training Steps and Accuracy**
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment10/Documentation/Inception/accuracy.png!
+
+**Graph**
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment10/Documentation/Inception/graph-run%3D.png!
+
+
+**Training scalars**
+Accuracy
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment10/Documentation/Inception/accuracy_1.png!
+
+cross_entropy
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment10/Documentation/Inception/cross_entropy_1.png!
+
+Final Training ops
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment10/Documentation/Inception/fianl_training_ops1.png!
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment10/Documentation/Inception/final_training_ops2.png!
+
+**Training Distributions**
+Activations
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment10/Documentation/Inception/activations.png!
+
+Final Training ops
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment10/Documentation/Inception/final_training_opsdis.png!
+
+**Training Histograms**
+Activations
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment10/Documentation/Inception/activations_hist.png!
+
+Final training ops
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment10/Documentation/Inception/final_training_opsHist.png!
+
+**Validation Scalars**
+Accuracy
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment10/Documentation/Inception/validation/accuracy_1.png!
+
+cross entropy
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment10/Documentation/Inception/validation/cross_entropy_1.png!
+
+Final Training ops
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment10/Documentation/Inception/validation/final_training_ops1.png!!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment10/Documentation/Inception/validation/final_training_ops2.png!
+
+**Validation Distributions**
+Activation's
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment10/Documentation/Inception/validation/activationDis.png!
+
+Final Training ops
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment10/Documentation/Inception/validation/final_training_opsDis.png!
+
+**Validation Histograms**
+Activation's
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment10/Documentation/Inception/validation/activationHist.png!
+
+Final Training ops
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment10/Documentation/Inception/validation/final_training_opsHist.png!
+
+
+h1.WebAPP
+
+
+**Test Images**:https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/tree/master/LabAssignment10/Source/tensorflow-web/static/Images
+
+**Model and Labels**:https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/tree/master/LabAssignment10/Source/tensorflow-web/data
+
+**Requesting from web app**
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment10/Documentation/webapp/request.png!
+
+**Output at WebAPP**
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment10/Documentation/webapp/outputwebapp.png!
+
+**Output at Server**
+!https://github.com/venkatesh-sg/Big-Data-Analytics-Lab-Assignments/blob/master/LabAssignment10/Documentation/webapp/output.png!
+
+
